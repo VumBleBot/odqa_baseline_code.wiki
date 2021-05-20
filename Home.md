@@ -19,7 +19,7 @@ VumBleBot은 ODQA 문제를 해결하기 위해 설계되었습니다. 질문에
 ![설계도](https://i.imgur.com/brVHcuq.png)
 
 # Project Readme
-본 Repository를 활용하기 위한 **가이드(Simple Use)** 및 **파일** **트리(File** **Structure)**에 관한 설명에 담겨있습니다. 
+본 Repository를 활용하기 위한 **가이드**(Simple Use) 및 **파일트리**(File Structure)에 관한 설명에 담겨있습니다. 
 ### [Readme](https://github.com/VumBleBot/odqa_baseline_code/blob/main/README.md)
 
 
