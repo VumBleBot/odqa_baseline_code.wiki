@@ -19,7 +19,7 @@ VumbleBot은 ODQA 문제를 해결하기 위해 설계되었습니다. 질문에
 
 # Project Readme
 본 Repository를 활용하기 위한 가이드(Simple Use) 및 파일 트리(File Structure)에 관한 설명에 담겨있습니다. 
-### [Fancy Readme](https://github.com/VumBleBot/odqa_baseline_code/blob/main/README.md)
+### [Readme](https://github.com/VumBleBot/odqa_baseline_code/blob/main/README.md)
 
 
 # [EDA](https://github.com/VumBleBot/Group-Activity/tree/main/documents/EDA)
@@ -28,22 +28,38 @@ VumbleBot은 ODQA 문제를 해결하기 위해 설계되었습니다. 질문에
 
 [1. 위키피디아 메타 정보 분석](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/wikidocs_eda.ipynb)
 
+제공된 지문 분석 및 토큰화된 결과 요약, Retriever가 Reader에게 전달해야 할 topk 개수 선정에 관한 자료들이 담겨있습니다.
+
 [2. 위키피디아 내부 중복 데이터 확인](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/wiki_duplication_EDA_EM.ipynb)
 
+`fuzzywuzzy ratio`를 활용하여 문서 내 중복을 판별하였습니다.    
+
 [3. 데이터 시각화](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/01-data_eda.ipynb)
+ 
+Boxplot 및 Histplot을 활용한 MRC / Korquad 데이터의 문서 길이 비교, 토큰 벡터를 TNSE로 시각화한 결과들입니다.
 
 [4. 예측값 후처리](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/prediction_post_processing.ipynb)
 
+예측된 결과값들의 관형사/부사/감탄사 등의 불용어 제거를 진행했습니다.
+
 [5. 문서와 사용자 질의에 등장한 단어들의 상관관계 분석](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/%EC%A7%88%EB%AC%B8%EB%B0%8F%EC%A7%80%EB%AC%B8%EA%B0%84_%EB%8B%A8%EC%96%B4%EB%B9%88%EB%8F%84_%EC%83%81%EA%B4%80%EA%B4%80%EA%B3%84.md)
+
+기계독해 과정에서 Vumblebot이 대답하기 어려워할만한 지문들을 분석하였습니다.
 
 [6-1. 예측값 프로파일링1](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/predict_checker.ipynb)
 
+Retriever가 전달한 topk만큼의 근거 지문 내에서 Vumblebot이 똑똑하게 정답을 예측하는지를 분류하였습니다.
+
 [6-2. 예측값 프로파일링2](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/prediction_eda.ipynb)
+
+예측값과 정답이 다른 사례들을 뽑아 유사관계/포함관계/언어맥락 등을 살펴보며 프로파일링을 진행했습니다.
 
 [7. 예측과 정답 간의 상관관계 분석](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/predict_checker.ipynb)
 
+Best prediction으로 분류된 에측과 정답간의 상관관계를 분석했습니다.
+
 # 논문 정리
-Open Domain Question Answering에 필요한 논문들을 정리했습니다.
+Open Domain Question Answering 문제를 해결하는데 도움이 될만한 논문들을 정리했습니다.
 
 [1-1. DrQA(2017)_1](https://github.com/VumBleBot/Group-Activity/blob/main/documents/Paper%20Review/DrQA(2017)/Reading%20Wikipedia%20to%20Answer%20Open-Domain%20Questions%20ee1d0a87f67b4279a6638877d660c768.md)
 
@@ -51,7 +67,12 @@ Open Domain Question Answering에 필요한 논문들을 정리했습니다.
 
 [2. Cluster-Former(2020)](https://github.com/VumBleBot/Group-Activity/blob/main/documents/Paper%20Review/Cluster-Former(2020)/Cluster-Former%20Clustering-based%20Sparse%20Transformer%20e4271d1c0ad74d38b4374d31aab82336.md)
 
+[3. Survey on ODQA(2007)](https://hackmd.io/@cdll-lo-ol-lo-ol/HyWdSdLDO)
+
 # [모델 아키텍처 조사](https://github.com/VumBleBot/Group-Activity/tree/main/documents/further_reading)
+
+Backbone 모델로 사용할 PLM의 아키텍처를 구현한 코드 조각들입니다.
+
 [1. Transformer](https://github.com/VumBleBot/Group-Activity/blob/main/documents/further_reading/0428_transformer.ipynb)
 
 [2. Albert & Roberta](https://github.com/VumBleBot/Group-Activity/blob/main/documents/further_reading/0429_RoBERTa.ipynb)
@@ -59,7 +80,13 @@ Open Domain Question Answering에 필요한 논문들을 정리했습니다.
 [3. Bert & Elmo](https://github.com/VumBleBot/Group-Activity/blob/main/documents/further_reading/0427_bert_bart.md)
 
 # [이슈 관리](https://github.com/VumBleBot/odqa_baseline_code/issues)
+
+Zenhub에서 제공하는 칸반보드 형식의 UI를 통해 `issue 관리`, `일정 관리`, `코드 리뷰`, `버그 리포트` 등을 진행하였습니다.
+
 ![zenhub를 통한 이슈관리](https://i.imgur.com/UDPFxw6.png)
 
 # [Milestone](https://github.com/VumBleBot/odqa_baseline_code/milestones)
+
+VumbleBot을 탄생시키기 까지 총 4주의 기간이 소요되었습니다. Milestone은 매 주간 Contributor들의 이정표가 되어주었습니다.
+
 ![마일스톤](https://i.imgur.com/vMq605g.png)
