@@ -6,7 +6,7 @@
 
 
 
-# 대회 요약
+# 대회 설명
 `Open-Domain Question Answering`은 주어지는 지문이 따로 존재하지 않고 사전에 구축되어있는 knowledge resource 에서 질문에 대답할 수 있는 문서를 찾는 과정입니다.
 
 ![img](https://i.imgur.com/DRa33GR.png)
