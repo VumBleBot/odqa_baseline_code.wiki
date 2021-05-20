@@ -6,34 +6,25 @@
 
 
 
-# 대회 설명
-`Open-Domain Question Answering`은 주어지는 지문이 따로 존재하지 않고 사전에 구축되어있는 knowledge resource 에서 질문에 대답할 수 있는 문서를 찾는 과정입니다.
+# VumbleBot 소개
 
-![img](https://i.imgur.com/DRa33GR.png)
-
-본 대회는 총 두가지의 단계로 참여하였습니다.
-
-첫 번째로 질문에 관련된 문서를 찾아주는 **Retriever**를 구축했습니다. 
-
-두번째는 관련된 문서를 읽고 간결한 답변을 내보내 주는 **Reader**를 구현했습니다. 
-
-이 두 단계를 각각 만든 뒤 둘을 이어 어려운 질문을 던져도 척척 답변을 해주는 질의응답 시스템을 만들었습다. 
+![범블봇](https://user-images.githubusercontent.com/46434838/118967865-2f0ca680-b9a6-11eb-9975-e5bd6ff793c0.gif)
 
 
-![img](https://i.imgur.com/XEzQXjC.png)
+`Open-Domain Question Answering` 다양한 주제에 대한 문서 집합으로부터 자연어 질의에 대한 답변을 찾아오는 task입니다. 이때 사용자 질의에 답변하기 위해 주어지는 지문이 따로 존재하지 않습니다. 따라서 사전에 구축되어있는 Knowledge Resource(본 글에서는 한국어 Wikipedia)에서 질문에 대답할 수 있는 문서를 찾는 과정이 필요합니다.     
+
+VumbleBot은 ODQA 문제를 해결하기 위해 설계되었습니다. 질문에 관련된 문서를 찾아주는 **Retriever**, 관련된 문서를 읽고 간결한 답변을 내보내 주는 **Reader**가 구현되어 있습니다. 이 두 단계를 거쳐 만들어진 VumbleBot은 어떤 어려운 질문을 던져도 **척척 답변을 해주는 질의응답 시스템**입니다.     
+
 
 
 # Project Readme
+본 Repository를 활용하기 위한 가이드(Simple Use) 및 파일 트리(File Structure)에 관한 설명에 담겨있습니다. 
 ### [Fancy Readme](https://github.com/VumBleBot/odqa_baseline_code/blob/main/README.md)
-
-
-
 
 
 # [EDA](https://github.com/VumBleBot/Group-Activity/tree/main/documents/EDA)
 60612개의 한국어 wikipedia 데이터를 EDA한 노트북 파일들입니다.
-
-![pic](https://i.imgur.com/hBnJP4z.png).   
+![pic](https://i.imgur.com/WfJNbFA.png)
 
 [1. 위키피디아 메타 정보 분석](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/wikidocs_eda.ipynb)
 
@@ -45,11 +36,11 @@
 
 [5. 문서와 사용자 질의에 등장한 단어들의 상관관계 분석](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/%EC%A7%88%EB%AC%B8%EB%B0%8F%EC%A7%80%EB%AC%B8%EA%B0%84_%EB%8B%A8%EC%96%B4%EB%B9%88%EB%8F%84_%EC%83%81%EA%B4%80%EA%B4%80%EA%B3%84.md)
 
-[6-1. 잘못된 예측값 정리1](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/predict_checker.ipynb)
+[6-1. 예측값 프로파일링1](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/predict_checker.ipynb)
 
-[6-2. 잘못된 예측값 정리2](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/prediction_eda.ipynb)
+[6-2. 예측값 프로파일링2](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/prediction_eda.ipynb)
 
-[7. 예측값과 정답 간 상관관계 분석](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/predict_checker.ipynb)
+[7. 예측과 정답 간의 상관관계 분석](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/predict_checker.ipynb)
 
 # 논문 정리
 Open Domain Question Answering에 필요한 논문들을 정리했습니다.
