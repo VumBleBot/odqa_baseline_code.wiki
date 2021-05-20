@@ -1,4 +1,4 @@
-# ✍️ Welcome to the odqa_baseline_code wiki!
+# ✍️ Welcome to the VumBleBot's wiki!
 # Contributors
 | ![스크린샷 2021-05-20 오후 6.05.18](https://i.imgur.com/9rYpzjS.png) | ![스크린샷 2021-05-20 오후 6.04.55](https://i.imgur.com/HYpUp39.png) | ![스크린샷 2021-05-20 오후 6.05.30](https://i.imgur.com/b265tZk.png) | ![스크린샷 2021-05-20 오후 6.05.40](https://i.imgur.com/sD2dhts.png) | ![스크린샷 2021-05-20 오후 6.05.06](https://i.imgur.com/XLqm43F.png) |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
@@ -6,14 +6,14 @@
 
 
 
-# VumbleBot 소개
+# VumBleBot 소개
 
 ![범블봇](https://user-images.githubusercontent.com/46434838/118967865-2f0ca680-b9a6-11eb-9975-e5bd6ff793c0.gif)
 
 
 `Open-Domain Question Answering` 다양한 주제에 대한 문서 집합으로부터 자연어 질의에 대한 답변을 찾아오는 task입니다. 이때 사용자 질의에 답변하기 위해 주어지는 지문이 따로 존재하지 않습니다. 따라서 사전에 구축되어있는 Knowledge Resource(본 글에서는 한국어 Wikipedia)에서 질문에 대답할 수 있는 문서를 찾는 과정이 필요합니다.     
 
-VumbleBot은 ODQA 문제를 해결하기 위해 설계되었습니다. 질문에 관련된 문서를 찾아주는 **Retriever**, 관련된 문서를 읽고 간결한 답변을 내보내 주는 **Reader**가 구현되어 있습니다. 이 두 단계를 거쳐 만들어진 VumbleBot은 어떤 어려운 질문을 던져도 **척척 답변을 해주는 질의응답 시스템**입니다.     
+VumBleBot은 ODQA 문제를 해결하기 위해 설계되었습니다. 질문에 관련된 문서를 찾아주는 **Retriever**, 관련된 문서를 읽고 간결한 답변을 내보내 주는 **Reader**가 구현되어 있습니다. 이 두 단계를 거쳐 만들어진 VumBleBot은 어떤 어려운 질문을 던져도 **척척 답변을 해주는 질의응답 시스템**입니다.     
 
 
 
@@ -44,11 +44,11 @@ Boxplot 및 Histplot을 활용한 MRC / Korquad 데이터의 문서 길이 비�
 
 [5. 문서와 사용자 질의에 등장한 단어들의 상관관계 분석](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/%EC%A7%88%EB%AC%B8%EB%B0%8F%EC%A7%80%EB%AC%B8%EA%B0%84_%EB%8B%A8%EC%96%B4%EB%B9%88%EB%8F%84_%EC%83%81%EA%B4%80%EA%B4%80%EA%B3%84.md)
 
-기계독해 과정에서 Vumblebot이 대답하기 어려워할만한 지문들을 분석하였습니다.
+기계독해 과정에서 VumBlebot이 대답하기 어려워할만한 지문들을 분석하였습니다.
 
 [6-1. 예측값 프로파일링1](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/predict_checker.ipynb)
 
-Retriever가 전달한 topk만큼의 근거 지문 내에서 Vumblebot이 똑똑하게 정답을 예측하는지를 분류하였습니다.
+Retriever가 전달한 topk만큼의 근거 지문 내에서 VumBlebot이 똑똑하게 정답을 예측하는지를 분류하였습니다.
 
 [6-2. 예측값 프로파일링2](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/prediction_eda.ipynb)
 
@@ -87,6 +87,6 @@ Zenhub에서 제공하는 칸반보드 형식의 UI를 통해 `issue 관리`, `�
 
 # [Milestone](https://github.com/VumBleBot/odqa_baseline_code/milestones)
 
-VumbleBot을 탄생시키기 까지 총 4주의 기간이 소요되었습니다. Milestone은 매 주간 Contributor들의 이정표가 되어주었습니다.
+VumBleBot을 탄생시키기 까지 총 4주의 기간이 소요되었습니다. Milestone은 매 주간 Contributor들의 이정표가 되어주었습니다.
 
 ![마일스톤](https://i.imgur.com/vMq605g.png)
