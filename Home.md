@@ -57,7 +57,7 @@ Retriever가 전달한 topk만큼의 근거 지문 내에서 VumBlebot이 `똑�
 
 [7. 예측과 정답 간의 상관관계 분석](https://github.com/VumBleBot/Group-Activity/blob/main/documents/EDA/predict_checker.ipynb)
 
-Best prediction으로 분류된 에측과 정답간의 `상관관계를 분석`했습니다.
+Best prediction으로 분류된 예측과 정답간의 `상관관계를 분석`했습니다.
 
 # 논문 정리
 `Open Domain Question Answering` 문제를 해결하는데 도움이 될만한 논문들을 정리했습니다.
