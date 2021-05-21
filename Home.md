@@ -7,9 +7,8 @@
 
 
 # VumBleBot 소개
-![무제](https://user-images.githubusercontent.com/46434838/119073926-0ed1fb80-ba29-11eb-8b14-6f736c6e9f4d.gif)
 
-
+![git범블봇](https://user-images.githubusercontent.com/46434838/119076357-61151b80-ba2d-11eb-87e7-828096cf23d5.gif)
 
 `Open-Domain Question Answering(ODQA)`는 다양한 주제에 대한 **문서 집합으로부터 자연어 질의에 대한 답변을 찾아오는 task**입니다. 이때 사용자 질의에 답변하기 위해 주어지는 지문이 따로 존재하지 않습니다. 따라서 사전에 구축되어있는 Knowledge Resource(본 글에서는 한국어 Wikipedia)에서 질문에 대답할 수 있는 문서를 찾는 과정이 필요합니다.     
 
