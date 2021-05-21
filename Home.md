@@ -88,6 +88,6 @@ Backbone 모델로 사용할 PLM의 아키텍처를 구현한 코드 조각들�
 
 # [Milestone](https://github.com/VumBleBot/odqa_baseline_code/milestones)
 
-VumBleBot을 탄생시키기 까지 총 4주의 기간이 소요되었습니다. Milestone은 매 주간 Contributor들의 이정표가 되어주었습니다.
+VumBleBot을 탄생시키기까지 총 4주의 기간이 소요되었습니다. Milestone은 매 주간 Contributor들의 이정표가 되어주었습니다.
 
 ![마일스톤](https://i.imgur.com/vMq605g.png)
