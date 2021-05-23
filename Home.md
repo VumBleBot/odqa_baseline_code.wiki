@@ -90,3 +90,14 @@ Backbone 모델로 사용할 PLM의 아키텍처를 구현한 코드 조각들�
 VumBleBot을 탄생시키기까지 총 4주의 기간이 소요되었습니다. Milestone은 매 주간 Contributor들의 이정표가 되어주었습니다.
 
 ![마일스톤](https://i.imgur.com/vMq605g.png)
+
+# [History of technology](https://hackmd.io/2HmhAHQYQ-GQNRUxfx2L3g)
+
+<img width="921" alt="스크린샷 2021-05-23 오전 11 21 18" src="https://user-images.githubusercontent.com/46434838/119246052-0b6d7a00-bbb9-11eb-9c7a-7ba348491ada.png">
+
+[Technical review](https://hackmd.io/2HmhAHQYQ-GQNRUxfx2L3g)
+
+VumBleBot을 만든 5명의 팀원이 함께 작성한 랩업 리포트입니다. 
+
+`모델, 실험 관리 및 검증 전략, 앙상블, 코드 추상화` 등 저희가 다룬 기술의 흐름과 고민의 흔적들이 담겨있습니다.
+
