@@ -1,6 +1,6 @@
 # ✍️ Welcome to the VumBleBot's wiki!
 # Contributors
-| ![스크린샷 2021-05-20 오후 6.05.18](https://i.imgur.com/9rYpzjS.png) | ![스크린샷 2021-05-20 오후 6.04.55](https://i.imgur.com/HYpUp39.png) | ![스크린샷 2021-05-20 오후 6.05.30](https://i.imgur.com/b265tZk.png) | ![스크린샷 2021-05-20 오후 6.05.40](https://i.imgur.com/sD2dhts.png) | ![스크린샷 2021-05-20 오후 6.05.06](https://i.imgur.com/XLqm43F.png) |
+| ![유령](https://user-images.githubusercontent.com/61135159/119263970-350bbd00-bc1c-11eb-9e0b-c18e6fd7fce8.jpg) | ![스크린샷 2021-05-20 오후 6.04.55](https://i.imgur.com/HYpUp39.png) | ![스크린샷 2021-05-20 오후 6.05.30](https://i.imgur.com/b265tZk.png) | ![스크린샷 2021-05-20 오후 6.05.40](https://i.imgur.com/sD2dhts.png) | ![스크린샷 2021-05-20 오후 6.05.06](https://i.imgur.com/XLqm43F.png) |
 | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ | ------------------------------------------------------------ |
 | [김종헌](https://github.com/olenmg)                          | [구건모](https://github.com/ggm1207)                         | [김성익](https://github.com/SeongIkKim)                      | [이수연](https://github.com/sooyounlee)                      | [신지영](https://github.com/ebbunnim)                        |
 
