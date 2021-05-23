@@ -95,7 +95,7 @@ VumBleBot을 탄생시키기까지 총 4주의 기간이 소요되었습니다. 
 
 <img width="921" alt="스크린샷 2021-05-23 오전 11 21 18" src="https://user-images.githubusercontent.com/46434838/119246052-0b6d7a00-bbb9-11eb-9c7a-7ba348491ada.png">
 
-[Technical review](https://hackmd.io/2HmhAHQYQ-GQNRUxfx2L3g)
+[Technical review](https://hackmd.io/@9NfvP9AZQL2Psilxs3oNBA/SyH-EkVt_)
 
 VumBleBot을 만든 5명의 팀원이 함께 작성한 랩업 리포트입니다. 
 
