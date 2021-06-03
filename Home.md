@@ -93,7 +93,7 @@ VumBleBot을 탄생시키기까지 총 4주의 기간이 소요되었습니다. 
 
 # [History of technology](https://hackmd.io/@9NfvP9AZQL2Psilxs3oNBA/SyH-EkVt_)
 
-<img width="921" alt="스크린샷 2021-05-23 오전 11 21 18" src="https://user-images.githubusercontent.com/46434838/119246052-0b6d7a00-bbb9-11eb-9c7a-7ba348491ada.png">
+<img width="921" alt="스크린샷 2021-05-23 오전 11 21 18" src="https://user-images.githubusercontent.com/40788624/120594757-5d958180-c47c-11eb-9daa-656ce3e6428f.png">
 
 [Technical review](https://hackmd.io/@9NfvP9AZQL2Psilxs3oNBA/SyH-EkVt_)
 
